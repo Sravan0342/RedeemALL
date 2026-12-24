@@ -33,6 +33,8 @@ Each stage adds one real-world cloud skill on top of the last, moving RedeemALL 
 | 3 | [**Storage account**](stage-3-storage-account/): offer images moved to Azure Blob Storage behind a private endpoint, read with a managed identity | Blob Storage, private endpoints, managed identity | Planned |
 | 4 | [**Scale set and load balancer**](stage-4-scale-set-load-balancer/): the web server becomes a versioned VM Scale Set behind an Azure Load Balancer with autoscale | High availability, autoscaling, image versioning | Planned |
 
+**Stages 1 and 2 are complete.** Tools used, lessons learned and the gaps the next stages close: [Stages 1 and 2 wrap-up](STAGES-1-2-WRAP-UP.md).
+
 ### Where it ends up (after Stage 4)
 ```
                          Visitors

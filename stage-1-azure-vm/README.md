@@ -70,3 +70,5 @@ RedeemALL_vnet 10.0.0.0/16
 ## Next improvements
 - Switch from password sign-in to SSH keys.
 - Add HTTPS (port 443) with a free Let's Encrypt certificate.
+
+> **Wrap-up:** see the [Stages 1 and 2 summary](../STAGES-1-2-WRAP-UP.md) for every tool used and what I learned across both stages.
